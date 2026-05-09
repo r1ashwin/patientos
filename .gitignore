@@ -1,0 +1,30 @@
+.env
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+
+# Dependencies and build output
+**/node_modules/
+**/.next/
+
+# Local runtime artifacts
+final_backend/uploads/
+final_backend/scan_output/
+output_*/
+scan_output/
+scan_outputs/
+memory/
+
+# Local databases
+*.db
+final_backend/db.json
+
+# Large local model/checkpoint binaries (GitHub size limits)
+*.safetensors
+*.bin
+outputs/
+final_backend/outputs/
+
+# Remove accidentally downloaded YC pages/assets with embedded tokens
+frontend/public/icons/Apply to Y Combinator*
+frontend/public/icons/Apply to Y Combinator_files/
